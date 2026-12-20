@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estresse da soja na carteira de crédito</title>
+<style>
+:root{--fundo:#faf8f2;--texto:#1f2a1f;--suave:#5c665a;--linha:#e2ddd0;--destaque:#2f6b3a;--cinza:#d8d3c4;--serie:#9c9684;--alerta:#8a5200;color-scheme:light}
+html{background:#cfdac4}
+body{font:16px/1.55 system-ui,sans-serif;box-sizing:border-box;max-width:960px;min-height:100vh;margin:0 auto;padding:48px clamp(16px,6vw,72px) 0;display:flex;flex-direction:column;background:var(--fundo);color:var(--texto)}
+h1{font-size:clamp(26px,4vw,34px);line-height:1.2;font-weight:600;letter-spacing:-.01em;text-wrap:balance;margin:0 0 12px}
+h2{font-size:19px;line-height:1.3;font-weight:600;margin:56px 0 4px;padding-top:32px;border-top:1px solid var(--linha);text-wrap:balance}
+h2+p{margin-top:4px}
+p{color:var(--suave)} li{margin-bottom:6px}
+.numero{font-size:clamp(34px,6vw,52px);font-weight:700;letter-spacing:-.02em;margin:32px 0 4px;color:var(--texto)} .numero b{color:var(--destaque)}
+svg{width:100%;height:auto;font-size:14px} svg text{fill:var(--texto)}
+.rolagem{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--linha);padding:5px 6px;text-align:right}
+th:first-child,td:first-child{text-align:left} .aviso{color:var(--alerta);font-weight:600}
+details{margin-top:56px;padding-top:24px;border-top:1px solid var(--linha)} summary{cursor:pointer;font-weight:600}
+footer{margin:auto calc(-1 * clamp(16px,6vw,72px)) 0;padding:20px clamp(16px,6vw,72px);background:#173a27;color:#cfd9c6;font-size:13px}
+details{margin-bottom:48px}
+</style></head><body>
+<h1>Se a soja cair 25% em Mato Grosso, a perda esperada da carteira quase triplica</h1>
+<p class='aviso'>Exemplo com carteira fictícia: mostra o método, não o risco de uma cooperativa real.</p>
+<p class="numero">R$ 12,5 mi → <b>R$ 37,1 mi</b></p>
+<p>São R$ 24,6 milhões a mais, 13,7% do patrimônio
+(entre R$ 16,9 e 37,5 milhões em 80% das simulações).
+A saca iria de R$ 136,25 para R$ 102,19.</p>
+
+<h2>Como se chega nesse número</h2>
+<p><b>Preço cai → sobra menos caixa → sobe a chance de calote → a cooperativa espera perder mais.</b></p>
+<p>O modelo faz essa conta para cada tomador. A perda esperada é a chance de calote, vezes a parte que
+não se recupera, vezes o saldo devido.</p>
+<p>Exemplo: em 1 hectare próprio em Lucas do Rio Verde, a soja 25% mais barata reduz a sobra de R$ 3.245 para R$ 997. O preço cai, o custo não.</p>
+
+<h2>Há um sinal no passado: a soja caiu 40% e o atraso rural subiu depois</h2>
+<p>Preço médio da saca em Mato Grosso (IBGE, até 2025)</p>
+<svg viewBox="0 0 720 128" role="img"><polyline points="50,35 174,28 298,42 422,57 546,53" fill="none" stroke="var(--serie)" stroke-width="3"/><text x="50" y="123" text-anchor="middle">2021</text><text x="174" y="123" text-anchor="middle">2022</text><text x="298" y="123" text-anchor="middle">2023</text><text x="422" y="123" text-anchor="middle">2024</text><text x="546" y="123" text-anchor="middle">2025</text><text x="670" y="123" text-anchor="middle">2026</text><circle cx="50" cy="35" r="4" fill="var(--serie)"/><text x="50" y="25" text-anchor="middle">R$ 150</text><circle cx="174" cy="28" r="4" fill="var(--destaque)"/><text x="174" y="18" text-anchor="middle">R$ 166</text><circle cx="298" cy="42" r="4" fill="var(--serie)"/><text x="298" y="32" text-anchor="middle">R$ 134</text><circle cx="422" cy="57" r="4" fill="var(--destaque)"/><text x="422" y="47" text-anchor="middle">R$ 100</text><circle cx="546" cy="53" r="4" fill="var(--serie)"/><text x="546" y="43" text-anchor="middle">R$ 108</text></svg>
+<p>Crédito rural com mais de 90 dias de atraso (Banco Central; 2026 até 10/2026)</p>
+<svg viewBox="0 0 720 128" role="img"><polyline points="50,94 174,97 298,95 422,83 546,48 670,28" fill="none" stroke="var(--serie)" stroke-width="3"/><text x="50" y="123" text-anchor="middle">2021</text><text x="174" y="123" text-anchor="middle">2022</text><text x="298" y="123" text-anchor="middle">2023</text><text x="422" y="123" text-anchor="middle">2024</text><text x="546" y="123" text-anchor="middle">2025</text><text x="670" y="123" text-anchor="middle">2026</text><circle cx="50" cy="94" r="4" fill="var(--serie)"/><text x="50" y="84" text-anchor="middle">0,3%</text><circle cx="174" cy="97" r="4" fill="var(--serie)"/><text x="174" y="87" text-anchor="middle">0,2%</text><circle cx="298" cy="95" r="4" fill="var(--serie)"/><text x="298" y="85" text-anchor="middle">0,2%</text><circle cx="422" cy="83" r="4" fill="var(--serie)"/><text x="422" y="73" text-anchor="middle">0,9%</text><circle cx="546" cy="48" r="4" fill="var(--destaque)"/><text x="546" y="38" text-anchor="middle">2,6%</text><circle cx="670" cy="28" r="4" fill="var(--destaque)"/><text x="670" y="18" text-anchor="middle">3,6%</text></svg>
+<p>As duas coisas andaram juntas, mas juros, clima, recuperações judiciais e regras contábeis também pesaram.</p>
+
+<h2>Produtores concentram 76% da perda adicional</h2>
+<p>Perda esperada a mais, em R$ milhões</p>
+<svg viewBox="0 0 720 120" role="img"><text x="0" y="19">Produtores</text><rect x="190.0" y="6" width="420.0" height="18" fill="var(--destaque)"/><text x="616.0" y="19">18,7</text><text x="0" y="49">Comerciantes</text><rect x="190.0" y="36" width="92.2" height="18" fill="var(--cinza)"/><text x="288.2" y="49">4,1</text><text x="0" y="79">Transportadoras</text><rect x="190.0" y="66" width="36.6" height="18" fill="var(--cinza)"/><text x="232.6" y="79">1,6</text><text x="0" y="109">Indústrias</text><rect x="190.0" y="96" width="4.3" height="18" fill="var(--cinza)"/><text x="200.3" y="109">0,2</text></svg>
+
+<h2>Cada queda adicional custa mais que a anterior</h2>
+<p>Perda esperada a mais, em R$ milhões, por tamanho da queda no preço</p>
+<svg viewBox="0 0 720 230" role="img"><rect x="10" y="205.0" width="56" height="0.0" fill="var(--cinza)"/><text x="38" y="199.0" text-anchor="middle">0,0</text><text x="38" y="223" text-anchor="middle">0%</text><rect x="90" y="197.2" width="56" height="7.8" fill="var(--cinza)"/><text x="118" y="191.2" text-anchor="middle">2,7</text><text x="118" y="223" text-anchor="middle">5%</text><rect x="170" y="186.9" width="56" height="18.1" fill="var(--cinza)"/><text x="198" y="180.9" text-anchor="middle">6,2</text><text x="198" y="223" text-anchor="middle">10%</text><rect x="250" y="173.3" width="56" height="31.7" fill="var(--cinza)"/><text x="278" y="167.3" text-anchor="middle">10,8</text><text x="278" y="223" text-anchor="middle">15%</text><rect x="330" y="155.7" width="56" height="49.3" fill="var(--cinza)"/><text x="358" y="149.7" text-anchor="middle">16,9</text><text x="358" y="223" text-anchor="middle">20%</text><rect x="410" y="133.0" width="56" height="72.0" fill="var(--destaque)"/><text x="438" y="127.0" text-anchor="middle">24,6</text><text x="438" y="223" text-anchor="middle">25%</text><rect x="490" y="104.2" width="56" height="100.8" fill="var(--cinza)"/><text x="518" y="98.2" text-anchor="middle">34,5</text><text x="518" y="223" text-anchor="middle">30%</text><rect x="570" y="68.4" width="56" height="136.6" fill="var(--cinza)"/><text x="598" y="62.4" text-anchor="middle">46,7</text><text x="598" y="223" text-anchor="middle">35%</text><rect x="650" y="25.0" width="56" height="180.0" fill="var(--cinza)"/><text x="678" y="19.0" text-anchor="middle">61,6</text><text x="678" y="223" text-anchor="middle">40%</text></svg>
+<h2>O que investigar antes do vencimento</h2>
+<ol>
+<li><b>Listar quem deixa de cobrir a parcela</b>, começando por arrendatários com pouca soja travada, para renegociar. No cenário, eles somam 48% do saldo dos produtores.</li>
+<li><b>Incentivar a trava de preço</b> nos novos custeios.</li>
+<li><b>Medir quanto os comerciantes têm a receber</b> desses mesmos produtores.</li>
+<li><b>Conferir se provisão e capital aguentam</b> o cenário.</li>
+</ol>
+
+<details><summary>Números por segmento, premissas e limites</summary>
+<div class='rolagem'><table><tr><th>Segmento</th><th>Saldo (R$ mi)</th><th>PD antes</th><th>PD depois</th><th>Perda antes</th><th>Perda depois</th></tr><tr><td>Produtores</td><td>600,0</td><td>3,4%</td><td>10,5%</td><td>7,2</td><td>25,9</td></tr><tr><td>Transportadoras</td><td>100,0</td><td>4,3%</td><td>7,3%</td><td>1,9</td><td>3,6</td></tr><tr><td>Comerciantes</td><td>180,0</td><td>2,9%</td><td>6,3%</td><td>2,3</td><td>6,5</td></tr><tr><td>Indústrias</td><td>120,0</td><td>2,0%</td><td>1,9%</td><td>1,0</td><td>1,2</td></tr><tr><td><b>Total</b></td><td>1000,0</td><td>3,2%</td><td>8,4%</td><td>12,5</td><td>37,1</td></tr></table></div>
+<p>Perda adicional (R$ mi) ao variar cada premissa. A que mais pesa é a primeira.</p>
+<div class='rolagem'><table><tr><th>Premissa (faixa testada)</th><th>No valor baixo</th><th>No valor alto</th></tr><tr><td>Sensibilidade da PD ao caixa (0,8 a 2,3)</td><td>10,7</td><td>48,8</td></tr><tr><td>Volume de soja travado (0,5 a 1,5)</td><td>31,4</td><td>19,6</td></tr><tr><td>Desvalorização das garantias (0,5 a 1,5)</td><td>21,7</td><td>27,5</td></tr><tr><td>Repasse da queda ao frete (0,1 a 0,5)</td><td>23,6</td><td>27,2</td></tr><tr><td>Custo de produção (0,9 a 1,1)</td><td>22,7</td><td>26,2</td></tr><tr><td>Repasse da queda a farelo e óleo (0,65 a 0,9)</td><td>24,3</td><td>25,5</td></tr></table></div>
+<p><b>Dados usados e suas datas</b></p>
+<div class='rolagem'><table><tr><th>Dado</th><th>Período</th><th>Obtido em</th></tr><tr><td>Produção e produtividade por município (IBGE)</td><td>2025</td><td>20/12/2026</td></tr><tr><td>Preço médio anual da soja (IBGE)</td><td>2021 a 2025</td><td>20/12/2026</td></tr><tr><td>Atraso do crédito (Banco Central)</td><td>2021 a 10/2026</td><td>20/12/2026</td></tr><tr><td>Preço de partida (Imea, via imprensa)</td><td>18/12/2026</td><td>20/12/2026</td></tr><tr><td>Custo de produção (Imea)</td><td>safra 2026/27</td><td>20/12/2026</td></tr></table></div>
+<p>Preço: Imea, soja disponível em Mato Grosso, 18/12/2026, via reproduções na imprensa. Custo: Imea, custo operacional efetivo sem arrendamento, safra 2026/27 consolidada (planilha de custo ponderado, MT). Produtividade: IBGE.
+Arrendamento, dívida e soja travada são suposições.</p>
+<p>A sensibilidade do calote (0,8 a 2,3) vem de um único episódio, no crédito rural (que inclui pecuária),
+e é aplicada a todos os segmentos. O atraso é saldo acumulado, não probabilidade de calote em um ano.
+Choque de um ano, sem variar câmbio, clima ou juros. Não é cálculo de provisão pela Resolução CMN 4.966:
+operações que migrem para o estágio 2 podem elevar a provisão mais do que o mostrado.</p>
+</details>
+<footer>Projeto de estudo com carteira fictícia. Fontes: IBGE, Banco Central e Imea, consultadas em dezembro de 2026. · <a href="https://github.com/wrkcoronel/risco-credito-soja-mt" style="color:inherit">código no GitHub</a></footer>
+</body></html>
