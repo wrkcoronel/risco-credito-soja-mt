@@ -84,9 +84,9 @@ def tabela(cabecalho, linhas):
 
 
 CSS = """
-:root{--fundo:#faf8f2;--texto:#1f2a1f;--suave:#5c665a;--linha:#e2ddd0;--destaque:#2f6b3a;--cinza:#d8d3c4;--serie:#9c9684;--alerta:#8a5200;color-scheme:light}
-html{background:#cfdac4}
-body{font:16px/1.55 system-ui,sans-serif;box-sizing:border-box;max-width:960px;min-height:100vh;margin:0 auto;padding:48px clamp(16px,6vw,72px) 0;display:flex;flex-direction:column;background:var(--fundo);color:var(--texto)}
+:root{--fundo:#fafaf7;--texto:#1c2a1f;--suave:#68736a;--linha:#e5e5dc;--destaque:#2f6b3a;--cinza:#d8d3c4;--serie:#9c9684;--alerta:#8a5200;color-scheme:light}
+html{background:var(--fundo)}
+body{font:16px/1.55 system-ui,sans-serif;box-sizing:border-box;max-width:960px;min-height:100vh;margin:0 auto;padding:0 clamp(16px,6vw,72px);display:flex;flex-direction:column;background:var(--fundo);color:var(--texto)}
 h1{font-size:clamp(26px,4vw,34px);line-height:1.2;font-weight:600;letter-spacing:-.01em;text-wrap:balance;margin:0 0 12px}
 h2{font-size:19px;line-height:1.3;font-weight:600;margin:56px 0 4px;padding-top:32px;border-top:1px solid var(--linha);text-wrap:balance}
 h2+p{margin-top:4px}
@@ -97,8 +97,11 @@ svg{width:100%;height:auto;font-size:14px} svg text{fill:var(--texto)}
 th,td{border-bottom:1px solid var(--linha);padding:5px 6px;text-align:right}
 th:first-child,td:first-child{text-align:left} .aviso{color:var(--alerta);font-weight:600}
 details{margin-top:56px;padding-top:24px;border-top:1px solid var(--linha)} summary{cursor:pointer;font-weight:600}
-footer{margin:auto calc(-1 * clamp(16px,6vw,72px)) 0;padding:20px clamp(16px,6vw,72px);background:#173a27;color:#cfd9c6;font-size:13px}
-details{margin-bottom:48px}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:20px 0;font-size:13px;color:var(--suave)}
+header{border-bottom:1px solid var(--linha);margin-bottom:40px} header b{color:var(--texto);font-weight:600}
+header b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--destaque);margin-right:8px}
+footer{margin-top:auto;border-top:1px solid var(--linha)} footer a{color:inherit}
+details{margin-bottom:56px}
 """
 
 
@@ -154,6 +157,7 @@ def gerar_html(p, resumo, cenarios, tornado, faixa, ficticia, antes, municipios=
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estresse da soja na carteira de crédito</title>
 <style>{CSS}</style></head><body>
+<header><b>Risco de crédito da soja</b><span>Mato Grosso · dezembro de 2026</span></header>
 <h1>Se a soja cair {q:.0%} em Mato Grosso, a perda esperada da carteira {efeito}</h1>
 {aviso}
 <p class="numero">R$ {mi(t['perda_base'])} mi → <b>R$ {mi(t['perda'])} mi</b></p>
@@ -202,5 +206,5 @@ e é aplicada a todos os segmentos. O atraso é saldo acumulado, não probabilid
 Choque de um ano, sem variar câmbio, clima ou juros. Não é cálculo de provisão pela Resolução CMN 4.966:
 operações que migrem para o estágio 2 podem elevar a provisão mais do que o mostrado.</p>
 </details>
-<footer>Projeto de estudo com carteira fictícia. Fontes: IBGE, Banco Central e Imea, consultadas em dezembro de 2026. · <a href="https://github.com/wrkcoronel/risco-credito-soja-mt" style="color:inherit">código no GitHub</a></footer>
+<footer><span>Carteira fictícia · IBGE, Banco Central e Imea</span><a href="https://github.com/wrkcoronel/risco-credito-soja-mt">código no GitHub</a></footer>
 </body></html>"""
