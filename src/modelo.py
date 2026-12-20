@@ -12,7 +12,7 @@ from pathlib import Path
 
 from dados_publicos import ler_municipios
 
-RAIZ = Path(__file__).parent
+RAIZ = Path(__file__).resolve().parent.parent
 SEGMENTOS = ["produtor", "transportadora", "comerciante", "industria"]
 NOMES = {"produtor": "Produtores", "transportadora": "Transportadoras",
          "comerciante": "Comerciantes", "industria": "Indústrias"}

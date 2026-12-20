@@ -14,4 +14,4 @@ Atraso acima de 90 dias sobre a carteira, média do ano (Banco Central, SCR.data
 
 **Não dá para afirmar:** que foi o preço. Ele caiu quase igual nos cinco, e custo, clima, recuperações judiciais e regras do crédito rural também são próprios do campo.
 
-Para refazer: `python estados.py`, depois de `python dados_bcb.py`.
+Para refazer: `python src/estados.py`, depois de `python src/dados_bcb.py`.

@@ -9,7 +9,7 @@ from concurrent.futures import ProcessPoolExecutor
 from datetime import date
 from pathlib import Path
 
-DADOS = Path(__file__).parent / "dados"
+DADOS = Path(__file__).resolve().parent.parent / "dados"
 BRUTOS = DADOS / "brutos" / "scr"
 TRATADOS = DADOS / "tratados"
 URL_SCR = "https://www.bcb.gov.br/pda/desig/scrdata_{}.zip"

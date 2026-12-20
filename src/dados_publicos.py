@@ -5,7 +5,7 @@ import urllib.request
 from datetime import date
 from pathlib import Path
 
-DADOS = Path(__file__).parent / "dados"
+DADOS = Path(__file__).resolve().parent.parent / "dados"
 TRATADO = DADOS / "tratados" / "soja_mt.csv"
 # IBGE, Produção Agrícola Municipal (tabela 5457): soja, municípios de MT, último ano.
 URL_PAM = ("https://apisidra.ibge.gov.br/values/t/5457/n6/in%20n3%2051/v/214,215,216"
