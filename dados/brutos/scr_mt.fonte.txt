@@ -1,0 +1,8 @@
+https://www.bcb.gov.br/pda/desig/scrdata_2021.zip
+https://www.bcb.gov.br/pda/desig/scrdata_2022.zip
+https://www.bcb.gov.br/pda/desig/scrdata_2023.zip
+https://www.bcb.gov.br/pda/desig/scrdata_2024.zip
+https://www.bcb.gov.br/pda/desig/scrdata_2025.zip
+https://www.bcb.gov.br/pda/desig/scrdata_2026.zip
+https://apisidra.ibge.gov.br/values/t/5457/n3/51/v/214,215/p/2021,2022,2023,2024,2025/c782/40124
+processado em 2026-12-20

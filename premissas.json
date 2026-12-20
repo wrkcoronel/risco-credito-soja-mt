@@ -1,0 +1,30 @@
+{
+  "preco_base": 136.25,
+  "fonte_preco": "Imea, soja disponível em Mato Grosso, 18/12/2026, via reproduções na imprensa",
+  "coe_ha": 5747.38,
+  "fonte_custo": "Imea, custo operacional efetivo sem arrendamento, safra 2026/27 consolidada (planilha de custo ponderado, MT)",
+  "queda": 0.25,
+  "municipio_foco": "Lucas do Rio Verde",
+  "patrimonio": 180000000,
+  "semente": 42,
+
+  "beta_pd": 1.55,
+  "fonte_beta": "calibrar.py: episódio 2022-2024 no crédito rural de MT (BCB, SCR.data)",
+  "custo_mult": 1.0,
+  "trava_mult": 1.0,
+  "arrendamento_sc": 14,
+  "repasse_frete": 0.25,
+  "custo_soja_industria": 0.80,
+  "repasse_derivados": 0.75,
+  "lgd_recebiveis_comerciante": 0.6,
+  "lgd_sensibilidade": {"terra": 0.20, "maquina": 0.15, "graos": 0.60, "recebiveis": 0.30},
+
+  "incerteza": {
+    "beta_pd": [0.8, 2.3],
+    "custo_mult": [0.9, 1.1],
+    "trava_mult": [0.5, 1.5],
+    "repasse_frete": [0.10, 0.50],
+    "repasse_derivados": [0.65, 0.90],
+    "lgd_mult": [0.5, 1.5]
+  }
+}

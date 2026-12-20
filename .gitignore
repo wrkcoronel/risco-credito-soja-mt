@@ -1,0 +1,5 @@
+__pycache__/
+saida/
+dados/brutos/scr/
+dados/brutos/imea/*.xlsx
+dados/brutos/ibge_malha_mt.*
