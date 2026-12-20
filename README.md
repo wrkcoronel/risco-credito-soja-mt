@@ -32,7 +32,7 @@ python estados.py                 # comparação entre estados
 
 ## Método
 
-O preço muda o caixa de cada tomador, o caixa muda a chance de calote, e a perda esperada é PD × LGD × saldo. As premissas ficam em `premissas.json`.
+O preço muda o caixa de cada tomador, o caixa muda a chance de calote, e a perda esperada = chance de calote (PD) × parte que não se recupera (LGD) × saldo devido. As premissas ficam em `premissas.json`.
 
 ## Limites
 
